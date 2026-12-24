@@ -37,6 +37,7 @@ import 'res/strings/sk.dart';
 import 'res/strings/tr.dart';
 import 'res/strings/tw.dart';
 import 'res/strings/uk.dart';
+import 'res/strings/ur.dart';
 
 class CountryLocalizations {
   final Locale locale;
@@ -133,6 +134,8 @@ class CountryLocalizations {
         return ko[countryCode];
       case 'km':
         return km[countryCode];
+      case 'ur':
+        return ur[countryCode];
       case 'ja':
         return ja[countryCode];
       case 'id':
@@ -191,6 +194,7 @@ class _CountryLocalizationsDelegate
       'it',
       'ko',
       'km',
+      'ur',
       'ja',
       'id',
       'cs',
