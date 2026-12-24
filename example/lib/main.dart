@@ -37,6 +37,7 @@ class MyApp extends StatelessWidget {
         const Locale('lt'),
         const Locale('ku'),
         const Locale('km'),
+        const Locale('ur'),
         const Locale('kk'),
         const Locale('nl'),
         const Locale('it'),

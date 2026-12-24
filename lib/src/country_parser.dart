@@ -39,6 +39,7 @@ import 'res/strings/sk.dart';
 import 'res/strings/tr.dart';
 import 'res/strings/tw.dart';
 import 'res/strings/uk.dart';
+import 'res/strings/ur.dart';
 
 /// Used to parse simple string representations of countries, commonly used in
 /// databases and other forms of storage, to a Country object.
@@ -296,6 +297,8 @@ class CountryParser {
         return kz;
       case 'km':
         return km;
+      case 'ur':
+        return ur;
       case 'fa':
         return fa;
       case 'en':
@@ -345,6 +348,7 @@ class CountryParser {
       const Locale('he'),
       const Locale('kk'),
       const Locale('km'),
+      const Locale('ur'),
       const Locale('fa'),
       const Locale.fromSubtags(languageCode: 'zh', scriptCode: 'Hans'),
       const Locale.fromSubtags(languageCode: 'zh', scriptCode: 'Hant'),
